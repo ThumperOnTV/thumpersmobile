@@ -2,8 +2,8 @@
 
 import { useState, useRef, useEffect } from "react"
 import { MessageCircle, X, Send, Bot, User } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { cn } from "@/lib/utils"
+import { Button } from "../components/ui/button"
+import { cn } from "../lib/utils"
 
 interface Message {
   id: string
